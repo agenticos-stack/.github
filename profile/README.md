@@ -13,7 +13,6 @@ Connect your existing team workflows (**Official WhatsApp Business API**, **Exce
 
 ## Free Hong Kong SME Tools (No Sign-Up Required)
 
-- **HK Team AI Seat Cost Calculator (No-Seat-Tax vs Copilot / ChatGPT Team):** [zh-HK](https://agenticos.hk/tools/ai-seat-cost-calculator/) · [English](https://agenticos.hk/en/tools/ai-seat-cost-calculator/)
 - **2026 HK WhatsApp Business API (WABA) Cost Calculator:** [zh-HK](https://agenticos.hk/tools/whatsapp-api-cost-calculator/) · [English](https://agenticos.hk/en/tools/whatsapp-api-cost-calculator/)
 - **Free Online HK Quotation & VO Generator (A4 PDF / Excel CSV / WhatsApp):** [zh-HK](https://agenticos.hk/templates/hk-quotation-excel/) · [English](https://agenticos.hk/en/templates/hk-quotation-excel/)
 
